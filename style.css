@@ -141,16 +141,17 @@ footer {
   }
 }
 
-.projects-section{
+.projects-section {
   text-align: center;
 }
+
 .projects {
   padding: 30px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap:80px;
+  gap: 80px;
 
   .card {
     box-shadow:
@@ -191,8 +192,33 @@ footer {
   }
 }
 
-.footer{
+.footer {
+  color: white;
+  flex-direction: column;
+  display: flex;
 
+  .footer__contactme {
+    flex-direction: column;
+    display: flex;
+    gap: 19px;
+    padding: 20px;
+
+    >p {
+      font-size: 1.3rem;
+    }
+
+    .footer__icons {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+
+      svg {
+        width: 50px;
+      }
+
+      padding-bottom: 30px;
+    }
+  }
 }
 
 @media (max-width: 600px) {
