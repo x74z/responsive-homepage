@@ -211,7 +211,6 @@ html {
     .footer__icons {
       display: flex;
       gap: 30px;
-      justify-content: center;
 
       svg {
         width: 50px;
@@ -229,6 +228,9 @@ html {
 
 @media (max-width: 600px) {
   /* phone styles */
+  .footer__icons {
+    justify-content: center;
+  }
 }
 
 @media (min-width: 601px) and (max-width: 1024px) {
@@ -301,6 +303,10 @@ html {
     align-items: center;
     flex-direction: row;
 
+    .footer__icons {
+      justify-content: left;
+    }
+
     > img {
       width: 20%;
     }
@@ -309,4 +315,54 @@ html {
 
 @media (min-width: 1025px) {
   /* desktop styles */
+
+  .projects {
+    display: grid;
+    padding: 0 6em 5em 6em;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .header--about-me {
+    display:flex;
+    flex-direction: row;
+    padding: 2em 6em;
+    gap:0px;
+
+    .header__img-container {
+      width: 40%;
+    }
+
+    .header__img-container img {
+      aspect-ratio: 1/1;
+    }
+
+    .header__body {
+      padding: 1em;
+      justify-content: right;
+      box-shadow:
+        0 10px 16px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+      h1 {
+        text-align: left;
+      }
+
+    }
+  }
+
+  .footer {
+    font-size: 1.3rem;
+    padding: 1em 3em;
+    align-items: center;
+    flex-direction: row;
+
+    .footer__icons {
+      justify-content: left;
+    }
+
+    > img {
+      aspect-ratio: 1.5/1;
+      width: 40%;
+    }
+  }
 }
